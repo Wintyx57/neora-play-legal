@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="demo.mux" group-title="Démo · Direct",Mux Test Stream (Big Buck Bunny, CC BY 3.0 Blender Foundation)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.apple" group-title="Démo · Direct",Apple Bip Bop (flux de test public)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+#EXTINF:-1 tvg-id="demo.unified" group-title="Démo · Direct",Unified Streaming Demo (Tears of Steel, CC BY 3.0)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 group-title="Démo · Films",Tears of Steel (2012, CC BY 3.0 Blender Foundation)
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 group-title="Démo · Films",Sintel (2010, CC BY 3.0 Blender Foundation)
+https://download.blender.org/durian/movies/Sintel.2010.1080p.mkv
+#EXTINF:-1 group-title="Démo · Films",Elephants Dream (2006, CC BY 2.5 Blender Foundation)
+https://download.blender.org/ED/ED_1024.avi

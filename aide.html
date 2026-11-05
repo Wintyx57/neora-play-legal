@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Néora Play — Aide</title>
+    <style>
+      :root {
+        --bg: #111418;
+        --surface: #1b2024;
+        --line: #2c3337;
+        --text: #eeefe9;
+        --muted: #b8bdbb;
+        --accent: #d6f465;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          16px/1.6 -apple-system,
+          system-ui,
+          Roboto,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 20px 64px;
+      }
+      h1 {
+        font-size: 32px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 20px;
+        margin: 36px 0 8px;
+      }
+      p {
+        color: var(--muted);
+      }
+      a {
+        color: var(--accent);
+      }
+      .lang {
+        font-size: 14px;
+      }
+      details {
+        background: var(--surface);
+        border-radius: 12px;
+        margin: 8px 0;
+      }
+      summary {
+        cursor: pointer;
+        list-style: none;
+        position: relative;
+        padding: 14px 44px 14px 16px;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary::after {
+        content: "";
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        width: 8px;
+        height: 8px;
+        border-right: 2px solid var(--muted);
+        border-bottom: 2px solid var(--muted);
+        transform: translateY(-70%) rotate(45deg);
+        transition: transform 0.25s cubic-bezier(0.2, 0, 0, 1);
+      }
+      details[open] summary::after {
+        transform: translateY(-30%) rotate(225deg);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        summary::after {
+          transition: none;
+        }
+      }
+      summary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+        border-radius: 12px;
+      }
+      details[open] summary {
+        border-bottom: 1px solid var(--line);
+      }
+      details p {
+        margin: 0;
+        padding: 12px 16px 16px;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--line);
+        margin: 48px 0;
+      }
+      .note {
+        color: var(--muted);
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Néora Play — Aide</h1>
+      <p class="lang"><a href="#en">English</a></p>
+      <p>
+        Les réponses aux questions les plus fréquentes. La plupart des soucis de
+        lecture viennent du fournisseur&nbsp;: dans l’application, «&nbsp;Vérifier
+        l’abonnement&nbsp;» (Ma Néora ou Mes abonnements) le dit en quelques secondes.
+      </p>
+      <h2>Lecture</h2>
+      <details>
+        <summary>Une chaîne ne marche pas ou coupe</summary>
+        <p>Les chaînes viennent du serveur de votre fournisseur. Quand une chaîne reste noire ou coupe, elle est le plus souvent en panne chez lui&nbsp;: essayez une autre version de la chaîne (options de la chaîne › Versions) ou réessayez plus tard. «&nbsp;Vérifier l’abonnement&nbsp;» dit si le problème vient du réseau, du fournisseur ou du compte.</p>
+      </details>
+      <details>
+        <summary>«&nbsp;Trop de connexions&nbsp;» ou chaîne refusée</summary>
+        <p>Votre abonnement n’autorise qu’un certain nombre d’écrans à la fois. Si un autre appareil ou une autre appli regarde avec le même compte, le fournisseur refuse la chaîne. Arrêtez la lecture ailleurs, puis relancez.</p>
+      </details>
+      <details>
+        <summary>Le guide est vide ou décalé</summary>
+        <p>Le guide vient du fournisseur. S’il est en avance ou en retard, corrigez-le&nbsp;: Mes abonnements › votre abonnement › Réglages avancés › Décalage du guide. Si une chaîne montre les programmes d’une autre, ou aucun&nbsp;: Options de la chaîne › Programme du guide. S’il est vide, le fournisseur n’en donne pas&nbsp;: Néora affiche alors les programmes chaîne par chaîne, quand il les fournit.</p>
+      </details>
+      <details>
+        <summary>Pas de son, ou une autre langue</summary>
+        <p>Néora décode lui-même le Dolby et le DTS&nbsp;: le volume de la TV marche toujours. Si une chaîne reste muette ou parle une autre langue, choisissez une autre piste pendant la lecture&nbsp;: Audio et sous-titres. Néora retient votre choix.</p>
+      </details>
+      <h2>Abonnements</h2>
+      <details>
+        <summary>Néora fournit-il des chaînes&nbsp;?</summary>
+        <p>Non. Néora est un lecteur&nbsp;: il lit les abonnements que vous avez déjà, chez le fournisseur de votre choix (compte Xtream ou liste M3U). Il ne vend ni chaîne ni abonnement.</p>
+      </details>
+      <details>
+        <summary>Ajouter un abonnement</summary>
+        <p>Mes abonnements › Ajouter&nbsp;: un compte Xtream (serveur, nom d’utilisateur, mot de passe) ou un lien M3U. Ces informations restent chiffrées sur l’appareil et ne vont qu’au serveur de votre fournisseur.</p>
+      </details>
+      <details>
+        <summary>Mon fournisseur demande un réglage particulier</summary>
+        <p>Certains fournisseurs demandent un réglage technique particulier. Indiquez celui qu’ils vous donnent&nbsp;: Mes abonnements › votre abonnement › Réglages avancés › Nom du lecteur (User-Agent).</p>
+      </details>
+      <h2>Téléphone et TV</h2>
+      <details>
+        <summary>Le téléphone comme télécommande</summary>
+        <p>Le téléphone et la TV sur le même Wi-Fi, Néora ouvert sur la TV. Sur le téléphone&nbsp;: Ma Néora › Télécommande de la TV, ou la tuile «&nbsp;Télécommande Néora&nbsp;» des réglages rapides. La première fois, un code à 4 chiffres s’affiche sur la TV.</p>
+      </details>
+      <details>
+        <summary>Regarder sur la TV depuis le téléphone</summary>
+        <p>Pendant un film ou une chaîne&nbsp;: le bouton TV. Néora trouve les Chromecast et les TV connectées (Samsung, LG, Sony, Philips…) sur le même Wi-Fi. La TV lit elle-même la vidéo&nbsp;: certains formats ne passent pas sur toutes les TV.</p>
+      </details>
+      <details>
+        <summary>Installer ma configuration sur une nouvelle TV</summary>
+        <p>Sur le téléphone&nbsp;: Ma Néora › Envoyer vers une TV. Les abonnements, favoris et réglages arrivent sur la TV, sans rien retaper.</p>
+      </details>
+      <h2>Néora Premium</h2>
+      <details>
+        <summary>Retrouver mon achat sur un autre appareil</summary>
+        <p>Connectez-vous avec le même compte Google, puis Néora Premium › Restaurer mes achats. Un achat vaut pour tous vos appareils.</p>
+      </details>
+      <details>
+        <summary>Résilier mon abonnement Premium</summary>
+        <p>Néora Premium › Résilier ou gérer mon abonnement, ou Google Play › Paiements et abonnements › Abonnements. Il reste actif jusqu’à la fin de la période payée.</p>
+      </details>
+      <h2>Une autre question&nbsp;?</h2>
+      <p>
+        Écrivez à <a href="mailto:robin.fuchs1997@gmail.com">robin.fuchs1997@gmail.com</a>.
+        Néora Play est un lecteur&nbsp;: il ne fournit aucune chaîne. Pour un souci de
+        chaînes ou de compte, contactez votre fournisseur.
+        <a href="confidentialite.html">Confidentialité</a> ·
+        <a href="accessibilite.html">Accessibilité</a>.
+      </p>
+      <p class="note">Google Cast, Android TV et Google TV sont des marques de Google LLC.</p>
+
+      <hr />
+
+      <h1 id="en" lang="en">Néora Play — Help</h1>
+      <div lang="en">
+      <p>
+        Answers to the most frequent questions. Most playback trouble comes from
+        the provider: in the app, “Check subscription” (My Néora or My
+        subscriptions) tells you in seconds.
+      </p>
+      <h2>Playback</h2>
+      <details>
+        <summary>A channel won’t play or keeps cutting out</summary>
+        <p>Channels come from your provider’s server. When a channel stays black or cuts out, it is usually down on their side: try another version of the channel (channel options › Versions) or try again later. “Check subscription” tells you whether the network, the provider or the account is at fault.</p>
+      </details>
+      <details>
+        <summary>“Too many connections” or channel refused</summary>
+        <p>Your subscription allows only a certain number of screens at once. If another device or app is watching with the same account, the provider refuses the channel. Stop playback elsewhere, then try again.</p>
+      </details>
+      <details>
+        <summary>The guide is empty or off</summary>
+        <p>The guide comes from the provider. If it runs early or late, fix it: My subscriptions › your subscription › Advanced settings › Guide time shift.  If a channel shows another channel’s programmes, or none: Channel options › Guide listing. If it is empty, the provider gives none: Néora then shows programmes channel by channel, when the provider sends them.</p>
+      </details>
+      <details>
+        <summary>No sound, or another language</summary>
+        <p>Néora decodes Dolby and DTS itself, so the TV volume always works. If a channel stays silent or speaks another language, pick another track during playback: Audio and subtitles. Néora remembers your choice.</p>
+      </details>
+      <h2>Subscriptions</h2>
+      <details>
+        <summary>Does Néora provide channels?</summary>
+        <p>No. Néora is a player: it plays the subscriptions you already have, from the provider of your choice (Xtream account or M3U playlist). It sells no channels and no subscriptions.</p>
+      </details>
+      <details>
+        <summary>Add a subscription</summary>
+        <p>My subscriptions › Add: an Xtream account (server, username, password) or an M3U link. These details stay encrypted on the device and only go to your provider’s server.</p>
+      </details>
+      <details>
+        <summary>My provider asks for a specific setting</summary>
+        <p>Some providers ask for a specific technical setting. Enter the one they give you: My subscriptions › your subscription › Advanced settings › Player name (User-Agent).</p>
+      </details>
+      <h2>Phone and TV</h2>
+      <details>
+        <summary>The phone as a remote</summary>
+        <p>Phone and TV on the same Wi-Fi, Néora open on the TV. On the phone: My Néora › TV remote, or the “Néora remote” quick settings tile. The first time, a 4-digit code shows on the TV.</p>
+      </details>
+      <details>
+        <summary>Watch on the TV from the phone</summary>
+        <p>During a film or a channel: the TV button. Néora finds Chromecasts and smart TVs (Samsung, LG, Sony, Philips…) on the same Wi-Fi. The TV plays the video itself: some formats don’t work on every TV.</p>
+      </details>
+      <details>
+        <summary>Set up a new TV with my settings</summary>
+        <p>On the phone: My Néora › Send to a TV. Subscriptions, favourites and settings arrive on the TV, with nothing to type again.</p>
+      </details>
+      <h2>Néora Premium</h2>
+      <details>
+        <summary>Get my purchase on another device</summary>
+        <p>Sign in with the same Google account, then Néora Premium › Restore purchases. One purchase covers all your devices.</p>
+      </details>
+      <details>
+        <summary>Cancel my Premium subscription</summary>
+        <p>Néora Premium › Cancel or manage my subscription, or Google Play › Payments &amp; subscriptions › Subscriptions. It stays active until the end of the paid period.</p>
+      </details>
+      <h2>Another question?</h2>
+      <p>
+        Write to <a href="mailto:robin.fuchs1997@gmail.com">robin.fuchs1997@gmail.com</a>.
+        Néora Play is a player: it provides no channels. For channel or account
+        trouble, contact your provider.
+        <a href="confidentialite.html">Privacy</a> ·
+        <a href="accessibilite.html">Accessibility</a>.
+      </p>
+      <p class="note">Google Cast, Android TV and Google TV are trademarks of Google LLC.</p>
+      </div>
+    </main>
+  </body>
+</html>
