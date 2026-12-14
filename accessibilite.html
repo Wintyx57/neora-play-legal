@@ -96,72 +96,212 @@
         border-top: 1px solid var(--line);
         margin: 48px 0;
       }
+      .liens {
+        font-size: 14px;
+        margin-top: 32px;
+      }
     </style>
   </head>
   <body>
     <main>
       <h1>Néora Play — Déclaration d’accessibilité</h1>
       <p class="lang"><a href="#en">English</a></p>
-      <p>Établie le 4 novembre 2026, pour la version 1.21 de l’application (Android, Android TV, Google TV). Objectif : les
-        critères WCAG 2.2 niveau AA, repris par la norme européenne EN 301 549. État : <strong>partiellement conforme</strong>.
-        Évaluation faite par l’éditeur : contrôles automatiques à chaque version, vérifications manuelles sur émulateurs
-        et sur une box Android TV.</p>
+      <p>
+        Établie le 4 novembre 2026, mise à jour le
+        14 décembre 2026
+        pour la version 1.25 de l’application (Android, Android TV, Google TV).
+        Objectif&nbsp;: les critères WCAG 2.2 niveau AA, repris par la norme
+        européenne EN 301 549. État&nbsp;:
+        <strong>partiellement conforme</strong>. Évaluation faite par
+        l’éditeur&nbsp;: contrôles automatiques à chaque version, vérifications
+        manuelles sur émulateurs et sur une box Android TV.
+      </p>
       <h2>Ce qui est en place</h2>
       <ul>
-        <li>Lecteur d’écran (TalkBack) : chaque bouton, ligne et affiche a un nom ; les titres de page et de section sont annoncés comme titres ; les messages d’état (« Signal perdu », erreurs de lecture) sont lus quand ils changent ; l’appui long annonce ce qu’il fait.</li>
-        <li>Contrôles automatiques de Google (Accessibility Test Framework) sur 15 écrans à chaque série de tests : aucune erreur.</li>
-        <li>Contraste mesuré (WCAG 2.2) : tous les textes de la charte au-dessus de 4,5:1, le focus au-dessus de 3:1 ; sous-titres sur un fond calculé pour garder 4,5:1 sur n’importe quelle image.</li>
-        <li>Texte agrandi jusqu’à 200 % : rien n’est coupé dans les réglages, l’accueil, les téléchargements et la barre d’onglets.</li>
-        <li>Cibles tactiles d’au moins 48 dp ; le choix et le focus ne reposent jamais sur la seule couleur.</li>
-        <li>Navigation complète à la télécommande, au clavier et sans geste tactile ; contour ivoire sur l’élément qui a le focus.</li>
-        <li>Sous-titres et audiodescription : Néora suit les préférences d’Android (Accessibilité › Sous-titres, audiodescription) ; le style choisi par l’utilisateur l’emporte sur celui de Néora.</li>
-        <li>Délais : les commandes du lecteur restent le temps choisi dans Android (Accessibilité › Délai pour effectuer une action).</li>
-        <li>Animations : désactivées quand Android le demande (Supprimer les animations) ; le carrousel de l’accueil s’arrête avec TalkBack.</li>
-        <li>Six langues ; changement de langue possible dans les réglages d’Android 13 et plus.</li>
+        <li>
+          Lecteur d’écran (TalkBack)&nbsp;: chaque bouton, ligne et affiche a un
+          nom&nbsp;; les titres de page et de section sont annoncés comme
+          titres&nbsp;; les messages d’état («&nbsp;Signal perdu&nbsp;», erreurs
+          de lecture) sont lus quand ils changent&nbsp;; l’appui long annonce ce
+          qu’il fait.
+        </li>
+        <li>
+          Contrôles automatiques de Google (Accessibility Test Framework) sur 15
+          écrans à chaque série de tests&nbsp;: aucune erreur.
+        </li>
+        <li>
+          Contraste mesuré (WCAG 2.2)&nbsp;: tous les textes de la charte
+          au-dessus de 4,5:1, le focus au-dessus de 3:1&nbsp;; sous-titres sur
+          un fond calculé pour garder 4,5:1 sur n’importe quelle image.
+        </li>
+        <li>
+          Texte agrandi jusqu’à 200 %&nbsp;: rien n’est coupé dans les réglages,
+          l’accueil, les téléchargements et la barre d’onglets.
+        </li>
+        <li>
+          Cibles tactiles d’au moins 48 dp&nbsp;; le choix et le focus ne
+          reposent jamais sur la seule couleur.
+        </li>
+        <li>
+          Navigation complète à la télécommande, au clavier et sans geste
+          tactile&nbsp;; contour ivoire sur l’élément qui a le focus.
+        </li>
+        <li>
+          Sous-titres et audiodescription&nbsp;: Néora suit les préférences
+          d’Android (Accessibilité › Sous-titres, audiodescription)&nbsp;; le
+          style choisi par l’utilisateur l’emporte sur celui de Néora.
+        </li>
+        <li>
+          Délais&nbsp;: les commandes du lecteur restent le temps choisi dans
+          Android (Accessibilité › Délai pour effectuer une action).
+        </li>
+        <li>
+          Animations&nbsp;: désactivées quand Android le demande (Supprimer les
+          animations)&nbsp;; le carrousel de l’accueil s’arrête avec TalkBack.
+        </li>
+        <li>
+          Sept langues, dont l’arabe (lecture de droite à gauche)&nbsp;;
+          changement de langue possible dans les réglages d’Android 13 et plus.
+        </li>
       </ul>
       <h2>Limites connues</h2>
       <ul>
-        <li>Le contenu (chaînes, films, sous-titres, audiodescription) vient du fournisseur de l’utilisateur : Néora ne peut proposer que ce qu’il fournit.</li>
-        <li>Les titres sous les affiches peuvent être raccourcis avec un texte très agrandi (l’affiche montre le titre en entier).</li>
-        <li>L’écoute complète avec TalkBack sur une TV n’a pas encore été faite sur un appareil réel.</li>
-        <li>Les bandes-annonces viennent de YouTube, dont le lecteur a sa propre accessibilité.</li>
-        <li>L’arabe (lecture de droite à gauche) est en préparation.</li>
+        <li>
+          Le contenu (chaînes, films, sous-titres, audiodescription) vient du
+          fournisseur de l’utilisateur&nbsp;: Néora ne peut proposer que ce
+          qu’il fournit.
+        </li>
+        <li>
+          Les titres sous les affiches peuvent être raccourcis avec un texte
+          très agrandi (l’affiche montre le titre en entier).
+        </li>
+        <li>
+          L’écoute complète avec TalkBack sur une TV n’a pas encore été faite
+          sur un appareil réel.
+        </li>
+        <li>
+          Les bandes-annonces viennent de YouTube, dont le lecteur a sa propre
+          accessibilité.
+        </li>
+        <li>
+          La mise en page de droite à gauche (arabe) n’a pas encore été vérifiée
+          avec TalkBack.
+        </li>
       </ul>
       <h2>Signaler un problème</h2>
-      <p>Un obstacle, un écran difficile à utiliser ? Écrivez à <a href="mailto:robin.fuchs1997@gmail.com">robin.fuchs1997@gmail.com</a>
-        (ou, dans l’application, Aide › Signaler un problème). Réponse sous 7 jours.</p>
+      <p>
+        Un obstacle, un écran difficile à utiliser&nbsp;? Écrivez à
+        <a href="mailto:robin.fuchs1997@gmail.com">robin.fuchs1997@gmail.com</a>
+        (ou, dans l’application, Aide › Signaler un problème). Réponse sous 7
+        jours.
+      </p>
+
+      <nav class="liens" aria-label="Pages de Néora Play">
+        <a href="aide.html">Aide</a> ·
+        <a href="accessibilite.html" aria-current="page">Accessibilité</a> ·
+        <a href="confidentialite.html">Confidentialité</a> ·
+        <a href="mentions-legales.html">Mentions légales</a> ·
+        <a href="conditions-premium.html">Conditions de Néora Premium</a>
+      </nav>
 
       <hr />
 
       <h1 id="en" lang="en">Néora Play — Accessibility statement</h1>
       <div lang="en">
-      <p>Written on 4 November 2026, for version 1.21 of the app (Android, Android TV, Google TV). Target: WCAG 2.2 level
-        AA, as used by the European standard EN 301 549. Status: <strong>partially conformant</strong>. Assessed by the
-        publisher: automated checks in every version, manual checks on emulators and on an Android TV box.</p>
-      <h2>What is in place</h2>
-      <ul>
-        <li>Screen reader (TalkBack): every button, row and poster has a name; page and section titles are announced as headings; status messages (“Signal lost”, playback errors) are read when they change; long press says what it does.</li>
-        <li>Google's automated checks (Accessibility Test Framework) on 15 screens in every test run: no errors.</li>
-        <li>Measured contrast (WCAG 2.2): every text colour of the design above 4.5:1, the focus above 3:1; subtitles on a box computed to keep 4.5:1 over any picture.</li>
-        <li>Text enlarged up to 200%: nothing cut in settings, home, downloads and the tab bar.</li>
-        <li>Touch targets of 48 dp at least; selection and focus never rely on colour alone.</li>
-        <li>Full navigation with a remote, a keyboard and without touch gestures; ivory outline on the focused element.</li>
-        <li>Captions and audio description: Néora follows Android's preferences (Accessibility › Captions, audio description); the user's caption style wins over Néora's.</li>
-        <li>Timing: the player controls stay for the time chosen in Android (Accessibility › Time to take action).</li>
-        <li>Motion: off when Android asks (Remove animations); the home carousel stops with TalkBack.</li>
-        <li>Six languages; the app language can be chosen in Android 13+ settings.</li>
-      </ul>
-      <h2>Known limits</h2>
-      <ul>
-        <li>Content (channels, films, subtitles, audio description) comes from the user's provider: Néora can only offer what it provides.</li>
-        <li>Titles under posters may be shortened with very large text (the poster shows the whole title).</li>
-        <li>A complete listening pass with TalkBack on a TV has not yet been done on a real device.</li>
-        <li>Trailers come from YouTube, whose player has its own accessibility.</li>
-        <li>Arabic (right-to-left) is in preparation.</li>
-      </ul>
-      <h2>Report a problem</h2>
-      <p>Something in your way? Write to <a href="mailto:robin.fuchs1997@gmail.com">robin.fuchs1997@gmail.com</a>
-        (or, in the app, Help › Report a problem). Answer within 7 days.</p>
+        <p>
+          Written on 4 November 2026, updated on
+          14 December 2026
+          for version 1.25 of the app (Android, Android TV, Google TV). Target:
+          WCAG 2.2 level AA, as used by the European standard EN 301 549.
+          Status: <strong>partially conformant</strong>. Assessed by the
+          publisher: automated checks in every version, manual checks on
+          emulators and on an Android TV box.
+        </p>
+        <h2>What is in place</h2>
+        <ul>
+          <li>
+            Screen reader (TalkBack): every button, row and poster has a name;
+            page and section titles are announced as headings; status messages
+            (“Signal lost”, playback errors) are read when they change; long
+            press says what it does.
+          </li>
+          <li>
+            Google's automated checks (Accessibility Test Framework) on 15
+            screens in every test run: no errors.
+          </li>
+          <li>
+            Measured contrast (WCAG 2.2): every text colour of the design above
+            4.5:1, the focus above 3:1; subtitles on a box computed to keep
+            4.5:1 over any picture.
+          </li>
+          <li>
+            Text enlarged up to 200%: nothing cut in settings, home, downloads
+            and the tab bar.
+          </li>
+          <li>
+            Touch targets of 48 dp at least; selection and focus never rely on
+            colour alone.
+          </li>
+          <li>
+            Full navigation with a remote, a keyboard and without touch
+            gestures; ivory outline on the focused element.
+          </li>
+          <li>
+            Captions and audio description: Néora follows Android's preferences
+            (Accessibility › Captions, audio description); the user's caption
+            style wins over Néora's.
+          </li>
+          <li>
+            Timing: the player controls stay for the time chosen in Android
+            (Accessibility › Time to take action).
+          </li>
+          <li>
+            Motion: off when Android asks (Remove animations); the home carousel
+            stops with TalkBack.
+          </li>
+          <li>
+            Seven languages, Arabic (right-to-left) included; the app language
+            can be chosen in Android 13+ settings.
+          </li>
+        </ul>
+        <h2>Known limits</h2>
+        <ul>
+          <li>
+            Content (channels, films, subtitles, audio description) comes from
+            the user's provider: Néora can only offer what it provides.
+          </li>
+          <li>
+            Titles under posters may be shortened with very large text (the
+            poster shows the whole title).
+          </li>
+          <li>
+            A complete listening pass with TalkBack on a TV has not yet been
+            done on a real device.
+          </li>
+          <li>
+            Trailers come from YouTube, whose player has its own accessibility.
+          </li>
+          <li>
+            The right-to-left layout (Arabic) has not yet been checked with
+            TalkBack.
+          </li>
+        </ul>
+        <h2>Report a problem</h2>
+        <p>
+          Something in your way? Write to
+          <a href="mailto:robin.fuchs1997@gmail.com"
+            >robin.fuchs1997@gmail.com</a
+          >
+          (or, in the app, Help › Report a problem). Answer within 7 days.
+        </p>
+
+        <nav class="liens" aria-label="Néora Play pages">
+          <a href="aide.html#en">Help</a> ·
+          <a href="accessibilite.html#en" aria-current="page">Accessibility</a>
+          · <a href="confidentialite.html#en">Privacy</a> ·
+          <a href="mentions-legales.html#en">Legal notice</a> ·
+          <a href="conditions-premium.html#en">Néora Premium terms</a>
+        </nav>
       </div>
     </main>
   </body>

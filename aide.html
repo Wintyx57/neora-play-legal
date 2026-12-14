@@ -100,6 +100,10 @@
         color: var(--muted);
         font-size: 13px;
       }
+      .liens {
+        font-size: 14px;
+        margin-top: 32px;
+      }
     </style>
   </head>
   <body>
@@ -108,141 +112,326 @@
       <p class="lang"><a href="#en">English</a></p>
       <p>
         Les réponses aux questions les plus fréquentes. La plupart des soucis de
-        lecture viennent du fournisseur&nbsp;: dans l’application, «&nbsp;Vérifier
-        l’abonnement&nbsp;» (Ma Néora ou Mes abonnements) le dit en quelques secondes.
+        lecture viennent du fournisseur&nbsp;: dans l’application,
+        «&nbsp;Vérifier l’abonnement&nbsp;» (Ma Néora ou Mes abonnements) le dit
+        en quelques secondes.
       </p>
       <h2>Lecture</h2>
       <details>
         <summary>Une chaîne ne marche pas ou coupe</summary>
-        <p>Les chaînes viennent du serveur de votre fournisseur. Quand une chaîne reste noire ou coupe, elle est le plus souvent en panne chez lui&nbsp;: essayez une autre version de la chaîne (options de la chaîne › Versions) ou réessayez plus tard. «&nbsp;Vérifier l’abonnement&nbsp;» dit si le problème vient du réseau, du fournisseur ou du compte.</p>
+        <p>
+          Les chaînes viennent du serveur de votre fournisseur. Quand une chaîne
+          reste noire ou coupe, elle est le plus souvent en panne chez
+          lui&nbsp;: essayez une autre version de la chaîne (options de la
+          chaîne › Qualité de l’image, si elle en propose plusieurs) ou
+          réessayez plus tard. «&nbsp;Vérifier l’abonnement&nbsp;» dit si le
+          problème vient du réseau, du fournisseur ou du compte.
+        </p>
       </details>
       <details>
         <summary>«&nbsp;Trop de connexions&nbsp;» ou chaîne refusée</summary>
-        <p>Votre abonnement n’autorise qu’un certain nombre d’écrans à la fois. Si un autre appareil ou une autre appli regarde avec le même compte, le fournisseur refuse la chaîne. Arrêtez la lecture ailleurs, puis relancez.</p>
+        <p>
+          Votre abonnement n’autorise qu’un certain nombre de connexions à la
+          fois. Si un autre appareil ou une autre appli regarde avec le même
+          compte, le fournisseur refuse la chaîne. Arrêtez la lecture ailleurs,
+          puis relancez.
+        </p>
       </details>
       <details>
         <summary>Le guide est vide ou décalé</summary>
-        <p>Le guide vient du fournisseur. S’il est en avance ou en retard, corrigez-le&nbsp;: Mes abonnements › votre abonnement › Réglages avancés › Décalage du guide. Si une chaîne montre les programmes d’une autre, ou aucun&nbsp;: Options de la chaîne › Programme du guide. S’il est vide, le fournisseur n’en donne pas&nbsp;: Néora affiche alors les programmes chaîne par chaîne, quand il les fournit.</p>
+        <p>
+          Le guide vient du fournisseur. S’il est en avance ou en retard,
+          corrigez-le&nbsp;: Mes abonnements › votre abonnement › Réglages
+          avancés › Décalage du guide. Si une chaîne montre les programmes d’une
+          autre, ou aucun&nbsp;: Options de la chaîne › Programme du guide. S’il
+          est vide, le fournisseur n’en donne pas&nbsp;: Néora affiche alors les
+          programmes chaîne par chaîne, quand il les fournit.
+        </p>
       </details>
       <details>
         <summary>Pas de son, ou une autre langue</summary>
-        <p>Néora décode lui-même le Dolby et le DTS&nbsp;: le volume de la TV marche toujours. Si une chaîne reste muette ou parle une autre langue, choisissez une autre piste pendant la lecture&nbsp;: Audio et sous-titres. Néora retient votre choix.</p>
+        <p>
+          Néora décode lui-même le Dolby et le DTS&nbsp;: le volume de la TV
+          marche toujours. Si une chaîne reste muette ou parle une autre langue,
+          choisissez une autre piste pendant la lecture&nbsp;: Audio et
+          sous-titres. Néora retient votre choix.
+        </p>
       </details>
       <h2>Abonnements</h2>
       <details>
         <summary>Néora fournit-il des chaînes&nbsp;?</summary>
-        <p>Non. Néora est un lecteur&nbsp;: il lit les abonnements que vous avez déjà, chez le fournisseur de votre choix (compte Xtream ou liste M3U). Il ne vend ni chaîne ni abonnement.</p>
+        <p>
+          Non. Néora est un lecteur&nbsp;: il lit les abonnements que vous avez
+          déjà, chez le fournisseur de votre choix (compte Xtream, lien ou
+          fichier M3U, serveur Jellyfin, tuner réseau). Il ne vend ni chaîne ni
+          abonnement.
+        </p>
       </details>
       <details>
         <summary>Ajouter un abonnement</summary>
-        <p>Mes abonnements › Ajouter&nbsp;: un compte Xtream (serveur, nom d’utilisateur, mot de passe) ou un lien M3U. Ces informations restent chiffrées sur l’appareil et ne vont qu’au serveur de votre fournisseur.</p>
+        <p>
+          Mes abonnements › Ajouter&nbsp;: un compte Xtream (serveur, nom
+          d’utilisateur, mot de passe), un lien ou un fichier M3U, un serveur
+          Jellyfin ou un tuner réseau. Ces informations restent chiffrées sur
+          l’appareil. Elles ne vont qu’au serveur de votre fournisseur, sauf
+          dans une sauvegarde ou une copie de configuration que vous faites, et
+          quand vous envoyez une vidéo vers une TV ou une autre application, qui
+          reçoit son adresse.
+        </p>
       </details>
       <details>
         <summary>Mon fournisseur demande un réglage particulier</summary>
-        <p>Certains fournisseurs demandent un réglage technique particulier. Indiquez celui qu’ils vous donnent&nbsp;: Mes abonnements › votre abonnement › Réglages avancés › Nom du lecteur (User-Agent).</p>
+        <p>
+          Certains fournisseurs demandent un réglage technique particulier.
+          Indiquez celui qu’ils vous donnent&nbsp;: Mes abonnements › votre
+          abonnement › Réglages avancés › Nom du lecteur (User-Agent).
+        </p>
       </details>
       <h2>Téléphone et TV</h2>
       <details>
         <summary>Le téléphone comme télécommande</summary>
-        <p>Le téléphone et la TV sur le même Wi-Fi, Néora ouvert sur la TV. Sur le téléphone&nbsp;: Ma Néora › Télécommande de la TV, ou la tuile «&nbsp;Télécommande Néora&nbsp;» des réglages rapides. La première fois, un code à 4 chiffres s’affiche sur la TV.</p>
+        <p>
+          Avec Néora Premium dans la version Google Play. Le téléphone et la TV
+          sur le même Wi-Fi, Néora ouvert sur la TV. Sur le téléphone&nbsp;: Ma
+          Néora › Télécommande sur le téléphone, ou la tuile «&nbsp;Télécommande
+          Néora&nbsp;» des réglages rapides. La première fois, le même code à 6
+          chiffres s’affiche sur la TV et sur le téléphone&nbsp;: validez sur la
+          TV avec la télécommande.
+        </p>
       </details>
       <details>
         <summary>Regarder sur la TV depuis le téléphone</summary>
-        <p>Pendant un film ou une chaîne&nbsp;: le bouton TV. Néora trouve les Chromecast et les TV connectées (Samsung, LG, Sony, Philips…) sur le même Wi-Fi. La TV lit elle-même la vidéo&nbsp;: certains formats ne passent pas sur toutes les TV.</p>
+        <p>
+          Pendant un film ou une chaîne&nbsp;: le bouton TV, ou Options ›
+          Diffuser sur la TV. Néora trouve les Chromecast et les TV connectées
+          (Samsung, LG, Sony, Philips…) sur le même Wi-Fi. La TV lit elle-même
+          la vidéo&nbsp;: certains formats ne passent pas sur toutes les TV.
+        </p>
       </details>
       <details>
-        <summary>Installer ma configuration sur une nouvelle TV</summary>
-        <p>Sur le téléphone&nbsp;: Ma Néora › Envoyer vers une TV. Les abonnements, favoris et réglages arrivent sur la TV, sans rien retaper.</p>
+        <summary>Copier ma configuration sur un autre appareil</summary>
+        <p>
+          Les deux appareils sur le même Wi-Fi, Néora ouvert sur chacun. Sur le
+          téléphone&nbsp;: Ma Néora › Copier ma configuration, puis choisissez
+          l’appareil&nbsp;; sur celui-ci, acceptez. Sinon, sur l’autre
+          appareil&nbsp;: Réglages › Recevoir depuis un téléphone, puis scannez
+          son QR code avec le téléphone. Abonnements, profils, favoris, Ma
+          liste, reprises et réglages arrivent sans rien retaper. La copie est
+          gratuite et se fait une fois. Garder ensuite favoris, Ma liste et
+          reprises à jour entre vos appareils, c’est la synchronisation, avec
+          Néora Premium.
+        </p>
       </details>
       <h2>Néora Premium</h2>
       <details>
         <summary>Retrouver mon achat sur un autre appareil</summary>
-        <p>Connectez-vous avec le même compte Google, puis Néora Premium › Restaurer mes achats. Un achat vaut pour tous vos appareils.</p>
+        <p>
+          Connectez-vous avec le même compte Google, puis Néora Premium ›
+          Restaurer mes achats. Un achat vaut pour tous vos appareils où Néora
+          est installé depuis Google Play avec ce compte.
+        </p>
       </details>
       <details>
         <summary>Résilier mon abonnement Premium</summary>
-        <p>Néora Premium › Résilier ou gérer mon abonnement, ou Google Play › Paiements et abonnements › Abonnements. Il reste actif jusqu’à la fin de la période payée.</p>
+        <p>
+          Néora Premium › Résilier ou gérer mon abonnement, ou Google Play ›
+          Paiements et abonnements › Abonnements. Il reste actif jusqu’à la fin
+          de la période payée.
+        </p>
+      </details>
+      <details>
+        <summary>Changer d’avis après un achat</summary>
+        <p>
+          Vous avez 14 jours pour vous rétracter (pour l’abonnement annuel, à
+          compter de la fin de l’essai gratuit). Pendant ce délai, l’écran Néora
+          Premium affiche la date limite et «&nbsp;Renoncer au contrat
+          ici&nbsp;»&nbsp;: Néora prépare l’e-mail de rétractation avec votre
+          numéro de commande, vous n’avez plus qu’à l’envoyer (sur une TV, un
+          code à scanner avec le téléphone l’ouvre tout prêt). Le remboursement
+          est fait sous 14 jours. Cet écran s’ouvre depuis un profil adulte.
+          Détails dans les
+          <a href="conditions-premium.html">conditions de Néora Premium</a>.
+        </p>
       </details>
       <h2>Une autre question&nbsp;?</h2>
       <p>
-        Écrivez à <a href="mailto:robin.fuchs1997@gmail.com">robin.fuchs1997@gmail.com</a>.
-        Néora Play est un lecteur&nbsp;: il ne fournit aucune chaîne. Pour un souci de
-        chaînes ou de compte, contactez votre fournisseur.
-        <a href="confidentialite.html">Confidentialité</a> ·
-        <a href="accessibilite.html">Accessibilité</a>.
+        Écrivez à
+        <a href="mailto:robin.fuchs1997@gmail.com">robin.fuchs1997@gmail.com</a
+        >. Néora Play est un lecteur&nbsp;: il ne fournit aucune chaîne. Pour un
+        souci de chaînes ou de compte, contactez votre fournisseur.
       </p>
-      <p class="note">Google Cast, Android TV et Google TV sont des marques de Google LLC.</p>
+      <p class="note">
+        Google Cast, Android TV et Google TV sont des marques de Google LLC.
+      </p>
+
+      <nav class="liens" aria-label="Pages de Néora Play">
+        <a href="aide.html" aria-current="page">Aide</a> ·
+        <a href="accessibilite.html">Accessibilité</a> ·
+        <a href="confidentialite.html">Confidentialité</a> ·
+        <a href="mentions-legales.html">Mentions légales</a> ·
+        <a href="conditions-premium.html">Conditions de Néora Premium</a>
+      </nav>
 
       <hr />
 
       <h1 id="en" lang="en">Néora Play — Help</h1>
       <div lang="en">
-      <p>
-        Answers to the most frequent questions. Most playback trouble comes from
-        the provider: in the app, “Check subscription” (My Néora or My
-        subscriptions) tells you in seconds.
-      </p>
-      <h2>Playback</h2>
-      <details>
-        <summary>A channel won’t play or keeps cutting out</summary>
-        <p>Channels come from your provider’s server. When a channel stays black or cuts out, it is usually down on their side: try another version of the channel (channel options › Versions) or try again later. “Check subscription” tells you whether the network, the provider or the account is at fault.</p>
-      </details>
-      <details>
-        <summary>“Too many connections” or channel refused</summary>
-        <p>Your subscription allows only a certain number of screens at once. If another device or app is watching with the same account, the provider refuses the channel. Stop playback elsewhere, then try again.</p>
-      </details>
-      <details>
-        <summary>The guide is empty or off</summary>
-        <p>The guide comes from the provider. If it runs early or late, fix it: My subscriptions › your subscription › Advanced settings › Guide time shift.  If a channel shows another channel’s programmes, or none: Channel options › Guide listing. If it is empty, the provider gives none: Néora then shows programmes channel by channel, when the provider sends them.</p>
-      </details>
-      <details>
-        <summary>No sound, or another language</summary>
-        <p>Néora decodes Dolby and DTS itself, so the TV volume always works. If a channel stays silent or speaks another language, pick another track during playback: Audio and subtitles. Néora remembers your choice.</p>
-      </details>
-      <h2>Subscriptions</h2>
-      <details>
-        <summary>Does Néora provide channels?</summary>
-        <p>No. Néora is a player: it plays the subscriptions you already have, from the provider of your choice (Xtream account or M3U playlist). It sells no channels and no subscriptions.</p>
-      </details>
-      <details>
-        <summary>Add a subscription</summary>
-        <p>My subscriptions › Add: an Xtream account (server, username, password) or an M3U link. These details stay encrypted on the device and only go to your provider’s server.</p>
-      </details>
-      <details>
-        <summary>My provider asks for a specific setting</summary>
-        <p>Some providers ask for a specific technical setting. Enter the one they give you: My subscriptions › your subscription › Advanced settings › Player name (User-Agent).</p>
-      </details>
-      <h2>Phone and TV</h2>
-      <details>
-        <summary>The phone as a remote</summary>
-        <p>Phone and TV on the same Wi-Fi, Néora open on the TV. On the phone: My Néora › TV remote, or the “Néora remote” quick settings tile. The first time, a 4-digit code shows on the TV.</p>
-      </details>
-      <details>
-        <summary>Watch on the TV from the phone</summary>
-        <p>During a film or a channel: the TV button. Néora finds Chromecasts and smart TVs (Samsung, LG, Sony, Philips…) on the same Wi-Fi. The TV plays the video itself: some formats don’t work on every TV.</p>
-      </details>
-      <details>
-        <summary>Set up a new TV with my settings</summary>
-        <p>On the phone: My Néora › Send to a TV. Subscriptions, favourites and settings arrive on the TV, with nothing to type again.</p>
-      </details>
-      <h2>Néora Premium</h2>
-      <details>
-        <summary>Get my purchase on another device</summary>
-        <p>Sign in with the same Google account, then Néora Premium › Restore purchases. One purchase covers all your devices.</p>
-      </details>
-      <details>
-        <summary>Cancel my Premium subscription</summary>
-        <p>Néora Premium › Cancel or manage my subscription, or Google Play › Payments &amp; subscriptions › Subscriptions. It stays active until the end of the paid period.</p>
-      </details>
-      <h2>Another question?</h2>
-      <p>
-        Write to <a href="mailto:robin.fuchs1997@gmail.com">robin.fuchs1997@gmail.com</a>.
-        Néora Play is a player: it provides no channels. For channel or account
-        trouble, contact your provider.
-        <a href="confidentialite.html">Privacy</a> ·
-        <a href="accessibilite.html">Accessibility</a>.
-      </p>
-      <p class="note">Google Cast, Android TV and Google TV are trademarks of Google LLC.</p>
+        <p>
+          Answers to the most frequent questions. Most playback trouble comes
+          from the provider: in the app, “Check subscription” (My Néora or My
+          subscriptions) tells you in seconds.
+        </p>
+        <h2>Playback</h2>
+        <details>
+          <summary>A channel won’t play or keeps cutting out</summary>
+          <p>
+            Channels come from your provider’s server. When a channel stays
+            black or cuts out, it is usually down on their side: try another
+            version of the channel (channel options › Picture quality, when it
+            offers several) or try again later. “Check subscription” tells you
+            whether the network, the provider or the account is at fault.
+          </p>
+        </details>
+        <details>
+          <summary>“Too many connections” or channel refused</summary>
+          <p>
+            Your subscription allows only a certain number of connections at
+            once. If another device or app is watching with the same account,
+            the provider refuses the channel. Stop playback elsewhere, then try
+            again.
+          </p>
+        </details>
+        <details>
+          <summary>The guide is empty or off</summary>
+          <p>
+            The guide comes from the provider. If it runs early or late, fix it:
+            My subscriptions › your subscription › Advanced settings › Guide
+            time shift. If a channel shows another channel’s programmes, or
+            none: Channel options › Guide listing. If it is empty, the provider
+            gives none: Néora then shows programmes channel by channel, when the
+            provider sends them.
+          </p>
+        </details>
+        <details>
+          <summary>No sound, or another language</summary>
+          <p>
+            Néora decodes Dolby and DTS itself, so the TV volume always works.
+            If a channel stays silent or speaks another language, pick another
+            track during playback: Audio &amp; Subtitles. Néora remembers your
+            choice.
+          </p>
+        </details>
+        <h2>Subscriptions</h2>
+        <details>
+          <summary>Does Néora provide channels?</summary>
+          <p>
+            No. Néora is a player: it plays the subscriptions you already have,
+            from the provider of your choice (Xtream account, M3U link or file,
+            Jellyfin server, network tuner). It sells no channels and no
+            subscriptions.
+          </p>
+        </details>
+        <details>
+          <summary>Add a subscription</summary>
+          <p>
+            My subscriptions › Add: an Xtream account (server, username,
+            password), an M3U link or file, a Jellyfin server or a network
+            tuner. These details stay encrypted on the device. They only go to
+            your provider’s server, except in a backup or setup copy you make,
+            and when you send a video to a TV or another app, which gets its
+            address.
+          </p>
+        </details>
+        <details>
+          <summary>My provider asks for a specific setting</summary>
+          <p>
+            Some providers ask for a specific technical setting. Enter the one
+            they give you: My subscriptions › your subscription › Advanced
+            settings › Player name (User-Agent).
+          </p>
+        </details>
+        <h2>Phone and TV</h2>
+        <details>
+          <summary>The phone as a remote</summary>
+          <p>
+            With Néora Premium in the Google Play version. Phone and TV on the
+            same Wi-Fi, Néora open on the TV. On the phone: My Néora › Phone as
+            remote, or the “Néora remote” quick settings tile. The first time,
+            the same 6-digit code shows on the TV and on the phone: confirm on
+            the TV with the remote.
+          </p>
+        </details>
+        <details>
+          <summary>Watch on the TV from the phone</summary>
+          <p>
+            During a film or a channel: the TV button, or Options › Cast to TV.
+            Néora finds Chromecasts and smart TVs (Samsung, LG, Sony, Philips…)
+            on the same Wi-Fi. The TV plays the video itself: some formats don’t
+            work on every TV.
+          </p>
+        </details>
+        <details>
+          <summary>Copy my setup to another device</summary>
+          <p>
+            Both devices on the same Wi-Fi, with Néora open on each. On the
+            phone: My Néora › Copy my setup, then pick the device and accept
+            there. Otherwise, on the other device: Settings › Receive from a
+            phone, then scan its QR code with the phone. Subscriptions,
+            profiles, favourites, My List, resume points and settings arrive
+            with nothing to type again. Copying is free and happens once.
+            Keeping favourites, My List and resume points up to date between
+            your devices afterwards is the sync, with Néora Premium.
+          </p>
+        </details>
+        <h2>Néora Premium</h2>
+        <details>
+          <summary>Get my purchase on another device</summary>
+          <p>
+            Sign in with the same Google account, then Néora Premium › Restore
+            purchases. One purchase covers all your devices where Néora was
+            installed from Google Play with that account.
+          </p>
+        </details>
+        <details>
+          <summary>Cancel my Premium subscription</summary>
+          <p>
+            Néora Premium › Cancel or manage my subscription, or Google Play ›
+            Payments &amp; subscriptions › Subscriptions. It stays active until
+            the end of the paid period.
+          </p>
+        </details>
+        <details>
+          <summary>Change your mind after buying</summary>
+          <p>
+            You have 14 days to withdraw (for the yearly subscription, counted
+            from the end of the free trial). During that period, the Néora
+            Premium screen shows the last day and “Withdraw from contract here”:
+            Néora prepares the withdrawal email with your order number, ready to
+            send (on a TV, a code you scan with your phone opens it ready). The
+            refund is made within 14 days. This screen opens from an adult
+            profile. See the
+            <a href="conditions-premium.html#en">Néora Premium terms</a>.
+          </p>
+        </details>
+        <h2>Another question?</h2>
+        <p>
+          Write to
+          <a href="mailto:robin.fuchs1997@gmail.com"
+            >robin.fuchs1997@gmail.com</a
+          >. Néora Play is a player: it provides no channels. For channel or
+          account trouble, contact your provider.
+        </p>
+        <p class="note">
+          Google Cast, Android TV and Google TV are trademarks of Google LLC.
+        </p>
+
+        <nav class="liens" aria-label="Néora Play pages">
+          <a href="aide.html#en" aria-current="page">Help</a> ·
+          <a href="accessibilite.html#en">Accessibility</a> ·
+          <a href="confidentialite.html#en">Privacy</a> ·
+          <a href="mentions-legales.html#en">Legal notice</a> ·
+          <a href="conditions-premium.html#en">Néora Premium terms</a>
+        </nav>
       </div>
     </main>
   </body>
